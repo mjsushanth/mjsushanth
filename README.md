@@ -30,7 +30,6 @@ into correct code, tensor shapes, masks, residual paths, data structures, and tr
 ## Sites, Notes:
 - Do visit my portfolio [Portfolio](https://mjsushanth.github.io/)
 - Personal: [Personal](https://mjsushanth.github.io/xianyunshi/)
-- Study notes around random ML/AI/DL literature, [Study Notes](https://github.com/mjsushanth/Study_Notes_Obsd)
 
 ---
 
