@@ -31,6 +31,10 @@ into correct code, tensor shapes, masks, residual paths, data structures, and tr
 ## Sites, Notes:
 - Do visit my portfolio [Portfolio](https://mjsushanth.github.io/)
 - Personal: [Personal](https://mjsushanth.github.io/xianyunshi/)
+- Slide decks:
+  - **FinSights** — production-grade financial RAG system, architecture through evaluation. [Deck](https://mjsushanth.github.io/FinSights/)
+  - **T2P-Reboot** — taking a text-to-motion pipeline apart: silent decode bugs, encoder blindness, a reproduced benchmark. [Deck](https://mjsushanth.github.io/T2P-motion-gen-redo/1)
+  - **MLX Debate Lab** — multi-agent debate with retrieval-grounded evidence, judged on a laptop. [Deck](https://mjsushanth.github.io/mlx-debate-lab/1)
 
 ---
 
