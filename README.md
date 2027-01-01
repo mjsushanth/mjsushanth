@@ -9,7 +9,6 @@ I like **AI/ML research**, **enterprise-scale data engineering**, building syste
 
 ## Sites, Notes:
 - Do visit my portfolio [Portfolio](https://mjsushanth.github.io/)
-- Personal: [Personal](https://mjsushanth.github.io/xianyunshi/)
 - Slide decks:
   - **FinSights** — production-grade financial RAG system, architecture through evaluation. [Deck](https://mjsushanth.github.io/FinSights/)
   - **T2P-Reboot** — taking a T2M pipeline apart: silent decode bugs, encoder blindness, a reproduced benchmark. [Deck](https://mjsushanth.github.io/T2P-motion-gen-redo/1)
